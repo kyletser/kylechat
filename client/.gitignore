@@ -1,0 +1,48 @@
+# Qt Creator and user-specific settings
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+*.qmlproject.user
+*.qmlproject.user.*
+*.autosave
+*.qmake.stash
+
+# Build directories
+build/
+build-*/
+
+# Common Qt generated files
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+
+# Qt Creator/clangd cache
+.qtc_clangd/
+
+# Make and compiler outputs
+Makefile
+Makefile.Debug
+Makefile.Release
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.dll
+*.exe
+*.out
+*.app
+*.pdb
+*.idb
+*.ilk
+
+# Build config folders often created by qmake/IDE
+debug/
+release/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

@@ -1,0 +1,34 @@
+# Server build
+server/**/bin/
+server/**/obj/
+server/**/.vs/
+server/**/Debug/
+server/**/Release/
+server/**/x64/
+server/**/ipch/
+server/*.sln.DotSettings.user
+server/VarifyServer/node_modules/
+
+# Client build
+client/bin/
+client/*.o
+client/*.obj
+client/*.exe
+client/*.pdb
+client/Makefile
+client/release/
+client/debug/
+
+# IDE
+.vs/
+.vscode/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.opendb
+*log.txt
+
+# OS
+Thumbs.db
+.DS_Store
